@@ -7,3 +7,4 @@ Lesson04_MUSIC_35sec_720p.mp4 filter=lfs diff=lfs merge=lfs -text
 Lesson04_TELEGRAM_QR_720p.mp4 filter=lfs diff=lfs merge=lfs -text
 Lesson04_MUSIC_PLUS15_720p.mp4 filter=lfs diff=lfs merge=lfs -text
 Lesson04_DISTINCT_MUSIC_720p.mp4 filter=lfs diff=lfs merge=lfs -text
+Lesson04_MUSIC_PLUS20_720p.mp4 filter=lfs diff=lfs merge=lfs -text
