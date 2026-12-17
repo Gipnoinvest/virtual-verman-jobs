@@ -2,11 +2,13 @@
 
 Этот файл читает Codex при запуске. Он короткий: подробные правила живут в документах на Google Диске, здесь порядок работы и чек-лист.
 
-## Три документа, которые открывать перед любым монтажом или правкой
+## Четыре документа, которые открывать перед любым монтажом или правкой
 
 1. Шаблон серии (единственный источник постоянных правил): https://docs.google.com/document/d/1hoC9oFu8J-3LdgsGAp2fQgWsrp4oZhm2xqUHWOdPLew/edit
 2. Карточка урока: шаблон https://docs.google.com/document/d/1o7KTIxtjEtcqzuz9D_qADh4f3IlvkYsGyuVCkkWTYcc/edit , текущий урок 5 «Ручей» https://docs.google.com/document/d/1YZRA-_mliJ3WFTzvuwc5UPINhcqxKA8JDJdqXS5RAmM/edit
 3. Библиотека футажей, где что лежит: https://docs.google.com/document/d/1FRyjf4dmvvIWfXjwjYZqwbvJ8woQ9VH6zwR9Gs1Hj7E/edit
+
+4. Эталон монтажа (механика и подача, без чужих надписей): https://docs.google.com/document/d/1dVFpOG-szaxf7DDt4mjgo9POLs4sfICDukM55BteaXY/edit
 
 Папка обмена на Google Диске: https://drive.google.com/drive/folders/1FfQDbqSw36SwdH5NZa49G4a4hQ1TUfTi
 
