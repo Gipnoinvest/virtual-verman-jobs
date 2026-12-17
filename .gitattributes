@@ -11,3 +11,4 @@ Lesson04_MUSIC_PLUS20_720p.mp4 filter=lfs diff=lfs merge=lfs -text
 Lesson04_AUDIBLE_MUSIC_720p.mp4 filter=lfs diff=lfs merge=lfs -text
 Lesson04_ROMANTIC_MUSIC_720p.mp4 filter=lfs diff=lfs merge=lfs -text
 Lesson04_TOPIC_MUSIC_720p.mp4 filter=lfs diff=lfs merge=lfs -text
+Ruchei_FINAL_720p.mp4 filter=lfs diff=lfs merge=lfs -text
